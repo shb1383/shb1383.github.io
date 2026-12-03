@@ -67,7 +67,7 @@ translate.addEventListener('click', () => {
     mobileContactNav.innerText = "コンタクト";
 
     // Hero section
-    heroSubheader.innerText = "マルチメディアコンテンツクリエイタ";
+    heroSubheader.innerText = "テクニカルコンテンツクリエイタ";
     heroCaption.innerText = "名古屋を拠点に、創造力と正確性を活かして、美しく高品質な仕事を提供します。";
 
     // Projects section
@@ -132,7 +132,7 @@ translate.addEventListener('click', () => {
     mobileContactNav.innerText = "CONTACT";
 
     // Hero section
-    heroSubheader.innerText = "MULTIMEDIA CONTENT CREATOR";
+    heroSubheader.innerText = "TECHNICAL CONTENT CREATOR";
     heroCaption.innerText = "Creating engaging & high-quality work through creativity & precision in Nagoya, Japan.";
 
     // Projects section
